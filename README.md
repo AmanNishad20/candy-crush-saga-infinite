@@ -24,18 +24,12 @@ Any modern web browser (Chrome, Edge, Firefox, Safari).
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/AmanNishad20/candy-crush-saga-infinite.git
+   cd candy-crush-saga-infinite
    ```
 
 2. **Open `index.html`:**
-   - Double-click `index.html` in your file explorer, **or**
-   - Serve it locally with a quick HTTP server:
-     ```bash
-     # Python 3
-     python -m http.server 8000
-     ```
-     Then visit `http://localhost:8000` in your browser.
+   - Double-click `index.html` in your file explorer
 
 ---
 
